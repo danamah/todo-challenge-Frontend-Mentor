@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Todo app</title>
+    <!-- ^ Fontawsome library -->
+    <link rel="stylesheet" href="./style/all.min.css" />
+    <!-- ^ Bootstrap css library -->
+    <link rel="stylesheet" href="./style/bootstrap.min.css" />
+    <!-- ^ myStyle Sheet -->
+    <link rel="stylesheet" href="./style/style.css" />
+    <!-- ^ google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="dark-mode">
+    <header class="py-5">
+      <div
+        class="container w-50 mx-auto d-flex justify-content-between align-items-center py-5"
+      >
+        <h1>Todo</h1>
+        <div class="icon">
+          <button id="changeModeBtn" type="button">
+            <img
+              class="d-block"
+              id="moonIcon"
+              src="./images/icon-moon.svg"
+              alt=""
+            />
+            <img
+              class="d-none"
+              id="sunIcon"
+              src="./images/icon-sun.svg"
+              alt=""
+            />
+          </button>
+        </div>
+      </div>
+      <input
+        class="form-control container p-3 my-2 w-50 mx-auto dark-card dark"
+        type="text"
+        id="addTask"
+        placeholder="Create a new todo..."
+      />
+    </header>
+    <section class="py-2">
+      <div class="tasks w-50 py-2 dark-tasks" id="tasksContainer">
+        <!-- js tasks -->
+      </div>
+      <div
+        class="data p-2 d-flex justify-content-between align-items-center mt-2 w-50 mx-auto"
+      >
+        <div class="item-left">
+          <p><span id="itemsLeft">5</span> item(s) left</p>
+        </div>
+        <div class="filters">
+          <button id="all" class="active">All</button>
+          <button id="active">Active</button>
+          <button id="complete">Completed</button>
+        </div>
+        <div class="delete-all">
+          <button id="clearAll">clear completed</button>
+        </div>
+      </div>
+    </section>
+    <footer class="py-3 text-center text-white">
+      <p class="option">Drag and drop to reorder list</p>
+      <div class="">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by <a href="#">Your Name Here</a>.
+      </div>
+    </footer>
+    <!-- ^ sweetAlert Library -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- ^ Bootstrap js library -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- ^ my js File -->
+    <script src="./js/index.js"></script>
+  </body>
+</html>
