@@ -63,7 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
       tasksBox.classList.remove("dark-tasks");
       addInput.classList.add("light-focus");
       addInput.classList.remove("dark-focus");
-      headerBg.style.backgroundImage = 'url("../images/bg-desktop-dark.jpg")';
+      headerBg.style.backgroundImage = 'url("./images/bg-desktop-dark.jpg")';
     } else {
       body.classList.remove("light-mode");
       body.classList.add("dark-mode");
@@ -75,7 +75,7 @@ document.addEventListener("DOMContentLoaded", function () {
       tasksBox.classList.remove("light-tasks");
       addInput.classList.remove("light-focus");
       addInput.classList.add("dark-focus");
-      headerBg.style.backgroundImage = 'url("../images/bg-desktop-light.jpg")';
+      headerBg.style.backgroundImage = 'url("./images/bg-desktop-light.jpg")';
     }
   }
 
