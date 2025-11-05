@@ -51,6 +51,7 @@ header .icon button{
 }
 header .form-control{
     border-color: transparent;
+    width: 50%;
 }
 header .form-control:focus {
     box-shadow: none;
@@ -84,6 +85,7 @@ section{
     -o-border-radius: 8px;
     position: relative;
     margin: -30px auto 0; 
+    width: 50%;
 }
 .tasks .task{
     border-bottom: 1px solid #494C6B;
@@ -142,7 +144,11 @@ section{
 .tasks .task:hover .crossBtn{
     opacity: 1;
 }
-.tasks .data .item-left p {
+section .data{
+    width: 50%;
+    margin-inline: auto;
+}
+section .data .item-left p {
     padding-top: 10px;
     font-family: var(--main-font);
     color: rgb(200, 203, 231);
@@ -177,8 +183,18 @@ section .data button:hover {
     color: var(--main-purple-color);
 }
 @media screen and (max-width:992px) {
+    header .form-control{
+        width: 90%;
+    }
+    section{
+        padding-bottom: 10px;
+    }
+    .tasks{
+        width: 90%;
+    }
     section .data {
         position: relative;
+        width: 90%;
     }
     section .data .filters {
         background-color: red;
